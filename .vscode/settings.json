@@ -1,0 +1,16 @@
+{
+  "emmet.triggerExpansionOnTab": true,
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact"
+  },
+  "compile-hero.disable-compile-files-on-did-save-code": true,
+  "compile-hero.typescript-output-toggle": false,
+  "compile-hero.typescriptx-output-toggle": false,
+  "compile-hero.javascript-output-toggle": false,
+  "css.lint.unknownAtRules": "ignore",
+  "cSpell.words": ["treeify"],
+  "files.associations": {
+    "*.css": "tailwindcss"
+  }
+}

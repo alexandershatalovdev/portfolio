@@ -19,20 +19,23 @@ export async function sendEmail(data: ContactFormInputs) {
   try {
     const { name, email, message } = result.data
     const { data, error } = await resend.emails.send({
-      from: 'alexandershatalovdev@gmail.com',
-      to: [email],
-      cc: ['alexandershatalovdev@gmail.com'],
+      // Sent from the domain verified in Resend
+      from: 'Aleksandr Shatalov <contact@aleksandrshatalov.com>',
+      to: ['alexandershatalovdev@gmail.com'],
+      replyTo: email,
       subject: 'Contact form submission',
       text: `Name: ${name}\nEmail: ${email}\nMessage: ${message}`,
       react: ContactFormEmail({ name, email, message })
     })
 
     if (!data || error) {
+      console.error('Resend error:', error)
       throw new Error('Failed to send email')
     }
 
     return { success: true }
   } catch (error) {
+    console.error('sendEmail failed:', error)
     return { error }
   }
 }

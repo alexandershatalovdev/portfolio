@@ -2,6 +2,7 @@
 import Intro from '@/components/intro'
 import RecentProjects from '@/components/recent-projects'
 import RecentPosts from '@/components/ui/recent-posts'
+import NewsletterForm from '@/components/newsletter-form'
 
 export default function Home() {
   return (
@@ -10,6 +11,8 @@ export default function Home() {
         <Intro />
         <RecentPosts />
         <RecentProjects />
+
+        <NewsletterForm />
       </div>
     </section>
   )
